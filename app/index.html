@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f3">
+  <meta name="description" content="系统集成项目管理工程师的章节练习、限时测验与错题回顾。">
+  <title>软考练习册</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
+  <script defer src="annual.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">▤</span>软考练习册</a>
+      <nav aria-label="主导航" id="navigation">
+        <a href="#home" data-page="home"><span aria-hidden="true">⌂</span>学习首页</a>
+        <a href="#chapters" data-page="chapters"><span aria-hidden="true">▤</span>章节练习</a>
+        <a href="#mock" data-page="mock"><span aria-hidden="true">◷</span>模拟考试</a>
+        <a href="#annual" data-page="annual"><span aria-hidden="true">▦</span>历年专题</a>
+        <a href="#review" data-page="review"><span aria-hidden="true">◇</span>错题与收藏</a>
+        <a href="#history" data-page="history"><span aria-hidden="true">▥</span>练习记录</a>
+        <a href="#library" data-page="library"><span aria-hidden="true">⊕</span>真题与导入</a>
+      </nav>
+      <p class="sidebar-note"><span aria-hidden="true"></span>学习记录保存在此浏览器</p>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><span>软考中级 <span class="separator" aria-hidden="true">/</span> <strong>系统集成项目管理工程师</strong></span><span id="today"></span></header>
+      <main id="main" tabindex="-1"></main>
+      <footer>软考练习册 <span>·</span> 系统集成项目管理工程师</footer>
+    </div>
+  </div>
+  <div id="alert" role="status" class="toast" hidden></div>
+</body>
+</html>
